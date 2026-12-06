@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>A Serilog sink that writes events to Lookout over HTTP/HTTPS.</Description>
+    <Authors>fantakim</Authors>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <RootNamespace>Serilog</RootNamespace>
+    <PackageTags>serilog;lookout</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/lookout-sdk/serilog-sinks-lookout</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/lookout-sdk/serilog-sinks-lookout</RepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Serilog.Sinks.Lookout.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Serilog" Version="4.3.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" Visible="false" PackagePath="" />
+  </ItemGroup>
+
+</Project>
